@@ -1,0 +1,1 @@
+"""SHATOU FLOW FastAPI application."""
